@@ -1,20 +1,20 @@
 {
-  "name": "graph_context",
-  "package": "graph-context",
-  "version": "1.0.0",
-  "title": "مكتبة graph_context — مكتبة graph_context للغة APL للغة APL",
-  "description": "مكتبة graph_context للغة APL. كلمات عربية للغة APL تلف حزمة graph_context.",
-  "entry": "graph_context_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "graph-context"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "graph_context"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-graph_context"
+ "name": "graph_context",
+ "package": "graph-context",
+ "version": "1.0.0",
+ "title": "مكتبة graph_context للغة APL",
+ "description": "مكتبة graph_context للغة APL. كلمات عربية للغة APL تلف حزمة graph_context.",
+ "entry": "graph_context_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "graph-context"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "graph_context"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-graph_context"
 }
